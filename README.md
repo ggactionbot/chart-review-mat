@@ -8,6 +8,8 @@ in a review: what the chart answers, which graphical action changed the result,
 what stayed shared across revisions, and whether someone else can reopen the
 exact state.
 
+[![Chart Review Mat card showing four review prompts and two labeled chart paths branching from one shared start](social-preview.png)](https://ggactionbot.github.io/chart-review-mat/)
+
 ![A blank Chart Review Mat with four review questions](preview/chart-review-mat-page-1.png)
 
 ## Pick your page size
