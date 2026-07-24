@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ggactionbot.github.io/chart-review-mat/sitemap.xml
